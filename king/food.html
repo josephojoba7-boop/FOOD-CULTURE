@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Food Culture</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;scroll-behavior:smooth;}
+body{background:#020617;color:white;}
+
+/* NAV */
+nav{
+position:fixed;width:100%;top:0;z-index:1000;
+display:flex;justify-content:center;
+padding:15px;background:#020617;
+border-bottom:1px solid #0ea5e9;
+}
+nav ul{display:flex;gap:30px;list-style:none;}
+nav ul li a{text-decoration:none;color:white;font-weight:600;transition:0.3s;}
+nav ul li a:hover{color:#0ea5e9;text-shadow:0 0 10px #0ea5e9;}
+
+/* HERO */
+.hero{
+height:100vh;display:flex;align-items:center;justify-content:center;
+text-align:center;
+background:url('brown.jpg') center/cover no-repeat;
+}
+.hero h1{font-size:3rem;}
+.hero p{margin-top:10px;color:#94a3b8;}
+
+section{padding:80px 20px;text-align:center;}
+
+/* HERO BUTTONS */
+.btn{
+padding:10px 20px;
+border:1px solid #0ea5e9;
+border-radius:25px;
+text-decoration:none;
+color:#0ea5e9;
+transition:0.3s;
+}
+.btn:hover{
+background:#0ea5e9;color:black;box-shadow:0 0 15px #0ea5e9;
+}
+
+/* SERVICES */
+.card-container{
+display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;margin-top:30px;
+}
+.card{
+background:#020617;border:1px solid #0ea5e9;border-radius:15px;padding:40px;
+transition:0.3s;
+background-size:cover;background-position:center;
+}
+
+.card:nth-child(1){background-image:url('images.jpg');}
+.card:nth-child(2){background-image:url('fire.jpg');}
+.card:nth-child(3){background-image:url('white.jpg');}
+.card:nth-child(4){background-image:url('pink.jpg');}
+.card:hover{
+transform:translateY(-10px) scale(1.05);
+background:#0ea5e9;color:black;
+box-shadow:0 0 25px #0ea5e9;
+}
+.card i{margin-right:10px;color:#25D366;}
+
+/* VISION */
+.vision{
+border:1px solid #0ea5e9;border-radius:15px;max-width:700px;margin:auto;
+padding:40px;transition:0.3s;
+}
+.vision:hover{
+background:#0ea5e9;color:black;box-shadow:0 0 20px #0ea5e9;
+}
+
+    /* Mission */
+.Mission{
+border:1px solid #0ea5e9;border-radius:15px;max-width:700px;margin:auto;
+padding:40px;transition:0.3s;
+}
+.Mission:hover{
+background:#0ea5e9;color:black;box-shadow:0 0 20px #0ea5e9;
+}
+
+/* ABOUT US */
+.about{
+border:1px solid #0ea5e9;border-radius:15px;max-width:700px;margin:auto;
+padding:40px;transition:0.3s;margin-top:40px;
+background:url('brown.jpg') center/cover no-repeat;
+background-blend-mode:overlay;background-color:rgba(2,6,23,0.8);
+}
+.about:hover{
+background:#0ea5e9;color:black;box-shadow:0 0 20px #0ea5e9;
+}
+
+footer{
+/* FOOTER */
+background:#020617;color:#94a3b8;text-align:center;padding:30px;border-top:1px solid #0ea5e9;
+}
+footer:hover{color:white;}
+
+/* WHATSAPP BUTTON */
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:12px 18px;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+box-shadow:0 5px 15px rgba(0,0,0,0.3);
+transition:0.3s;
+}
+.whatsapp:hover{transform:scale(1.1);background:#1ebe5d;}
+</style>
+</head>
+<body>
+
+<nav>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#vision">Vision</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#about">About Us</a></li>
+<li><a href="#Mission">Mission</a></li>
+</ul>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+<div>
+<h1>Food Culture</h1>
+<p>Future of Fufu & Traditional Foods</p>
+<div style="margin-top:30px;display:flex;gap:15px;justify-content:center;flex-wrap:wrap;">
+<a href="#vision" class="btn">Vision</a>
+<a href="#services" class="btn">Services</a>
+<a href="#about" class="btn">About Us</a>
+<a href="#contact" class="btn">Contact</a>
+<a href="#Mission" class="btn">Mission</a>
+</div>
+</div>
+</section>
+
+<!-- VISION -->
+<section id="vision">
+<div class="vision">
+<h2>Our Vision</h2>
+<p>To deliver high-quality traditional foods with a modern futuristic touch.</p>
+<p>We aim to innovate in local food processing, ensuring every product retains its authentic taste while meeting international quality standards. Our mission is to make traditional African foods accessible, sustainable, and enjoyable for everyone worldwide.</p>
+<p>We focus on fufu, bush meat, palm wine, and palm oil, combining technology with traditional methods to preserve the culture and flavor of our heritage.</p>
+</div>
+</section>
+
+<!-- Mission -->
+<section id="Mission">
+<div class="Mission">
+<h2>Our Mission</h2>
+<p>To deliver high-quality traditional foods with a modern futuristic touch.</p>
+<p>We aim to innovate in local food processing, ensuring every product retains its authentic taste while meeting international quality standards. Our mission is to make traditional African foods accessible, sustainable, and enjoyable for everyone worldwide.</p>
+<p>We focus on fufu, bush meat, palm wine, and palm oil, combining technology with traditional methods to preserve the culture and flavor of our heritage.</p>
+</div>
+</section>
+
+<!-- ABOUT US -->
+<section id="about">
+<div class="about">
+<h2>About Us</h2>
+<p>Food Culture is committed to producing the finest fufu and traditional foods with utmost cleanliness and care. Our white-ordered process ensures that every product comes from a clean, hygienic factory, maintaining top-notch quality.</p>
+<p>We specialize in fine fufu, bush meat, palm wine, and red palm oil, blending tradition with technology to give our customers authentic flavors with modern standards. Every step, from raw material selection to packaging, is monitored for excellence.</p>
+<p>We pride ourselves on delivering products that respect cultural heritage while meeting the demands of modern lifestyles.</p>
+</div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+<h2>Our Services</h2>
+<div class="card-container">
+
+<div class="card">
+<i class="fa-brands fa-whatsapp"></i><h3>Fufu Processing</h3>
+<p>Freshly processed fufu using traditional and modern techniques for best taste and quality.</p>
+</div>
+
+<div class="card">
+<i class="fa-brands fa-whatsapp"></i><h3>Bush Meat</h3>
+<p>Authentic bush meat carefully prepared to maintain flavor and quality.</p>
+</div>
+
+<div class="card">
+<i class="fa-brands fa-whatsapp"></i><h3>Palm Wine</h3>
+<p>Natural palm wine fermented traditionally for a refreshing and authentic taste.</p>
+</div>
+
+<div class="card">
+<i class="fa-brands fa-whatsapp"></i><h3>Palm Oil</h3>
+<p>High-quality red palm oil extracted naturally to retain nutrients and flavor.</p>
+</div>
+
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact">
+<h3>Contact Us</h3>
+<p><i class="fa-brands fa-whatsapp"></i> 08124661448 | <i class="fa-brands fa-whatsapp"></i> 09112797560 | <i class="fa-brands fa-whatsapp"></i> 08067091636</p>
+<p>© 2026 Food Culture</p>
+</footer>
+
+<!-- WHATSAPP FLOATING BUTTON -->
+<a href="https://wa.me/2348124661448" target="_blank" class="whatsapp"><i class="fa-brands fa-whatsapp"></i> Chat with us</a>
+
+</body>
+</html>
